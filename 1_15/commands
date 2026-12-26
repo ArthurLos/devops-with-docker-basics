@@ -1,0 +1,3 @@
+docker build -t evilbunny666/hello-world .
+docker login 
+docker push evilbunny666/hello-world
